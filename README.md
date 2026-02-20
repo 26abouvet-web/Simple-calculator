@@ -1,5 +1,8 @@
 # Calculator Chrome Extension 🧮
 
+<img width="402" height="468" alt="PowerToys_Paste_20260220180013" src="https://github.com/user-attachments/assets/e08fb72e-8cf8-4405-b9e5-00fb22126566" />
+
+
 A modern, feature-rich calculator extension for Google Chrome with light and dark themes.
 
 ## ✨ Features
